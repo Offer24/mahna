@@ -81,7 +81,7 @@ footer.f{margin:18px 0 28px;font-size:11.5px;color:#7b8a82;text-align:center;lin
 <header class="top"><div class="wrap">
 <div class="brand"><div class="mark">م</div><div><h1>مهنة</h1><p>وظائف مصر وطلبات الفري لانس — تقرير يومي</p></div></div>
 <div class="kpis"><div class="kpi"><b>54</b>وظائف مصر</div><div class="kpi"><b>53</b>طلبات فري لانس</div>
-<div class="kpi"><b>57</b>وصل حديثًا</div><div class="kpi"><b dir="ltr">2026-12-12 11:19</b>آخر تحديث</div></div>
+<div class="kpi"><b>57</b>وصل حديثًا</div><div class="kpi"><b dir="ltr">2026-12-12 11:20</b>آخر تحديث</div></div>
 <div class="tabs"><button class="tab on" data-tab="jobs" id="tabJobs">وظائف مصر</button><button class="tab" data-tab="free" id="tabFree">فري لانس</button></div>
 </div></header>
 <div class="bar"><div class="wrap"><div class="row">
@@ -120,6 +120,12 @@ function latRuns(s){
   return s.split(/([A-Za-z][A-Za-z0-9&+.\-\/]*)/g).map(function(p){
     return /^[A-Za-z]/.test(p) ? '<bdi dir="ltr">'+esc(p)+'</bdi>' : esc(p);
   }).join('');
+}
+function titleHtml(s){
+  s=s||'';
+  var first=(s.match(/[A-Za-z\u0600-\u06FF]/)||[''])[0];
+  if(/[A-Za-z]/.test(first)) return '<span dir="ltr" style="unicode-bidi:isolate">'+esc(s)+'</span>';
+  return latRuns(s);
 }
 function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function arPlural(n,one,two,few,many){
@@ -182,7 +188,7 @@ function card(it){
   chips.push(rd?'<span class="chip dt">'+esc(rd)+'</span>':'<span class="chip dt">تاريخ غير معلن</span>');
   const meta=[it.company,it.city].filter(Boolean).map(esc).join(' · ');
   return '<article class="card '+(it.tab==='free'?'free':'')+'">'
-   +'<h3><a href="'+it.url+'" target="_blank" rel="noopener">'+latRuns(it.title)+'</a></h3>'
+   +'<h3><a href="'+it.url+'" target="_blank" rel="noopener">'+titleHtml(it.title)+'</a></h3>'
    +(meta?'<div class="co">'+meta+'</div>':'')
    +'<div class="chips">'+chips.join('')+'</div>'
    +'<p class="snip">'+latRuns(it.snippet)+'</p>'
@@ -200,8 +206,9 @@ function render(){
   const all=D.filter(x=>x.tab===S.tab), vis=srt(all.filter(x=>pass(x)));
   const g = (S.sort==='sal')
     ? (S.tab==='jobs'
-        ? [['وظايف — الأعلى راتبًا شهريًا',vis.filter(x=>x.role!=='car_rental')],
-           ['سيارات للإيجار — الأعلى سعرًا (قسم لوحده، سعرها تكلفة مش راتب)',vis.filter(x=>x.role==='car_rental')]]
+        ? [['وظايف — الأعلى راتبًا شهريًا',vis.filter(x=>x.role!=='car_rental'&&x.salary)],
+           ['سيارات للإيجار — الأعلى سعرًا (قسم لوحده، سعرها تكلفة مش راتب)',vis.filter(x=>x.role==='car_rental')],
+           ['وظايف براتب غير معلن — الأحدث الأول',vis.filter(x=>x.role!=='car_rental'&&!x.salary).sort((x,y)=>(y.new?1:0)-(x.new?1:0)||((y.posted||'')>(x.posted||'')?1:-1))]]
         : [['طلبات — الأعلى ميزانية',vis]])
     : S.tab==='jobs'
     ? [['راتب معلن ١٥٬٠٠٠ جنيه أو أكثر',vis.filter(x=>x.salary&&x.salary>=15000)],
