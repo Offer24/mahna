@@ -75,11 +75,13 @@ footer.f{margin:18px 0 28px;font-size:11.5px;color:#7b8a82;text-align:center;lin
 @media (max-width:430px){.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.kpi{padding:6px 8px}.kpi b{font-size:13px}}
 
 .kpi b[dir]{unicode-bidi:isolate}
+.chip.eq{background:#eef4f1;color:#2c4a3f;font-weight:600}
+.note-role{background:#f3f7f5;border:1px solid #dbe7e1;color:#2c4a3f;border-radius:10px;padding:9px 11px;margin:10px 0 4px;font-size:12.5px;line-height:1.6}
 </style></head><body>
 <header class="top"><div class="wrap">
 <div class="brand"><div class="mark">م</div><div><h1>مهنة</h1><p>وظائف مصر وطلبات الفري لانس — تقرير يومي</p></div></div>
 <div class="kpis"><div class="kpi"><b>54</b>وظائف مصر</div><div class="kpi"><b>53</b>طلبات فري لانس</div>
-<div class="kpi"><b>57</b>وصل حديثًا</div><div class="kpi"><b dir="ltr">2026-12-12 11:14</b>آخر تحديث</div></div>
+<div class="kpi"><b>57</b>وصل حديثًا</div><div class="kpi"><b dir="ltr">2026-12-12 11:19</b>آخر تحديث</div></div>
 <div class="tabs"><button class="tab on" data-tab="jobs" id="tabJobs">وظائف مصر</button><button class="tab" data-tab="free" id="tabFree">فري لانس</button></div>
 </div></header>
 <div class="bar"><div class="wrap"><div class="row">
@@ -147,20 +149,32 @@ function pass(it,skip){
   if(skip!=='pt'&&S.pt&&!it.part_time) return false;
   return true;
 }
+const WORKDAYS=22;
 function val(x){return x.salary||x.price||(x.budget?x.budget[1]:0)||0;}
+/* figure the ranking actually compares, per tab */
+function mrate(x){
+  if(x.salary) return x.salary;
+  if(x.price) return x.period==='day' ? x.price*WORKDAYS : x.price;
+  return 0;
+}
+function rank(x){ return S.tab==='free' ? (x.budget?x.budget[1]:0) : mrate(x); }
 function srt(a){
   if(S.sort==='sal') return a.sort(function(x,y){
-    var vx=val(x),vy=val(y);
+    var vx=rank(x),vy=rank(y);
     if(vx&&!vy) return -1; if(!vx&&vy) return 1;
     return vy-vx||(y.new?1:0)-(x.new?1:0);
   });
+  if(S.sort==='pt') return a.sort((x,y)=>(y.part_time?1:0)-(x.part_time?1:0)||(y.new?1:0)-(x.new?1:0)||(val(y)-val(x)));
   return a.sort((x,y)=>(y.new?1:0)-(x.new?1:0)||(val(y)-val(x)));
 }
 function card(it){
   const chips=[];
   if(it.new) chips.push('<span class="chip new">جديد</span>');
   chips.push('<span class="chip">'+esc(it.role_label)+'</span>');
-  if(it.price) chips.push('<span class="chip sal">'+it.price.toLocaleString('en-US')+' جنيه/'+(it.period==='day'?'يوم':'شهر')+'</span>');
+  if(it.price){
+    chips.push('<span class="chip sal">'+it.price.toLocaleString('en-US')+' جنيه/'+(it.period==='day'?'يوم':'شهر')+'</span>');
+    if(it.period==='day') chips.push('<span class="chip eq" title="تحويل تقديري: '+WORKDAYS+' يوم عمل في الشهر">≈ '+(it.price*WORKDAYS).toLocaleString('en-US')+' جنيه شهريًا ('+WORKDAYS+' يوم)</span>');
+  }
   else if(it.salary) chips.push('<span class="chip sal">'+it.salary.toLocaleString('en-US')+' جنيه</span>');
   if(it.budget) chips.push('<span class="chip sal">'+(it.budget[0]===it.budget[1]?'$'+it.budget[0]:'$'+it.budget[0]+'–$'+it.budget[1])+'</span>');
   if(it.part_time) chips.push('<span class="chip pt">دوام جزئي</span>');
@@ -185,7 +199,10 @@ function suggest(){
 function render(){
   const all=D.filter(x=>x.tab===S.tab), vis=srt(all.filter(x=>pass(x)));
   const g = (S.sort==='sal')
-    ? [['مرتّب من الأعلى راتبًا/سعرًا للأقل',vis]]
+    ? (S.tab==='jobs'
+        ? [['وظايف — الأعلى راتبًا شهريًا',vis.filter(x=>x.role!=='car_rental')],
+           ['سيارات للإيجار — الأعلى سعرًا (قسم لوحده، سعرها تكلفة مش راتب)',vis.filter(x=>x.role==='car_rental')]]
+        : [['طلبات — الأعلى ميزانية',vis]])
     : S.tab==='jobs'
     ? [['راتب معلن ١٥٬٠٠٠ جنيه أو أكثر',vis.filter(x=>x.salary&&x.salary>=15000)],
        ['دوام جزئي',vis.filter(x=>x.role!=='car_rental'&&(!x.salary||x.salary<15000)&&x.part_time)],
@@ -194,6 +211,7 @@ function render(){
     : [['طلبات SEO — أولوية',vis.filter(x=>x.role==='seo')],
        ['باقي الطلبات',vis.filter(x=>x.role!=='seo')]];
   let h='';
+  if(S.sort==='sal') h+='<div class="note-role">الترتيب على أساس شهري. الأجر اليومي اتحوّل تقديريًا على أساس '+WORKDAYS+' يوم عمل في الشهر، والتحويل مكتوب جنب الرقم «≈ شهريًا». '+(S.tab==='jobs'?'سيارات الإيجار قسم لوحده لأن سعرها تكلفة مش راتب.':'الميزانية بالمبلغ الكلي للمشروع بالدولار.')+'</div>';
   if(!vis.length){
     if(EMPTY_NOTE[S.role]) h+='<div class="note-role">'+EMPTY_NOTE[S.role]+'</div>';
     const near=SUG.filter(s=>norm(s).slice(0,3)===norm(S.q).slice(0,3)).slice(0,3);
@@ -205,10 +223,17 @@ function render(){
     if(!p[1].length) return;
     h+='<div class="sec"><h2>'+p[0]+'</h2><span class="cnt">'+p[1].length+'</span></div>'+p[1].map(card).join('');
   });
-  $('#list').innerHTML=h; $('#nVis').textContent=vis.length; pushUrl();
+  $('#list').innerHTML=h; $('#nVis').textContent=vis.length; pushUrl(); syncControls();
   const cur=S.tab; S.tab='jobs'; const cj=D.filter(x=>pass(x)).length; S.tab='free'; const cf=D.filter(x=>pass(x)).length; S.tab=cur;
   $('#tabJobs').textContent='وظائف مصر ('+cj+')'; $('#tabFree').textContent='فري لانس ('+cf+')';
   chips(all);
+}
+function syncControls(){
+  document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on',x.dataset.sort===S.sort));
+  document.querySelectorAll('[data-pt]').forEach(x=>x.classList.toggle('on',!!S.pt));
+  document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('on',x.dataset.tab===S.tab));
+  const sb=document.querySelector('[data-sort="sal"]');
+  if(sb) sb.textContent = S.tab==='free' ? 'الأعلى ميزانية' : 'الأعلى راتبًا';
 }
 function pushUrl(){
   try{var u=new URL(location.href);
@@ -279,7 +304,8 @@ try{const p=new URLSearchParams(location.search);
  if(p.get('pt')==='1')S.pt=true;
  if(p.get('q')){S.q=p.get('q');const qi=$('#q');if(qi)qi.value=S.q;}
 }catch(e){}
-if(S.tab!=='jobs'){document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('on',x.dataset.tab===S.tab));const th=$('#tabHint');if(th)th.textContent='طلبات فري لانس';}
+syncControls();
+if(S.tab!=='jobs'){const th=$('#tabHint');if(th)th.textContent='طلبات فري لانس';}
 render();
 if(S.q){suggest();}
 </script></body></html>
