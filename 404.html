@@ -78,6 +78,7 @@ footer.f{margin:18px 0 28px;font-size:11.5px;color:#7b8a82;text-align:center;lin
 .chip.eq{background:#eef4f1;color:#2c4a3f;font-weight:600}
 .note-role{background:#f3f7f5;border:1px solid #dbe7e1;color:#2c4a3f;border-radius:10px;padding:9px 11px;margin:10px 0 4px;font-size:12.5px;line-height:1.6}
 .card .snip:empty{display:none}
+.snip.ph{color:#7c8b84}
 </style></head><body>
 <header class="top"><div class="wrap">
 <div class="brand"><div class="mark">م</div><div><h1>مهنة</h1><p>وظائف مصر وطلبات الفري لانس — تقرير يومي</p></div></div>
@@ -192,7 +193,9 @@ function card(it){
    +'<h3><a href="'+it.url+'" target="_blank" rel="noopener">'+titleHtml(it.title)+'</a></h3>'
    +(meta?'<div class="co">'+meta+'</div>':'')
    +'<div class="chips">'+chips.join('')+'</div>'
-   +((it.snippet||'').trim()?'<p class="snip">'+latRuns(it.snippet)+'</p>':'')
+   +(function(){const sn=(it.snippet||'').trim();
+      if(sn) return '<p class="snip">'+latRuns(sn)+'</p>';
+      return '<p class="snip ph">'+latRuns('إعلان على '+it.source+' — التفاصيل الكاملة في صفحة الإعلان.')+'</p>';})()
    +'<div class="foot"><a class="go" href="'+it.url+'" target="_blank" rel="noopener">افتح الإعلان على '+esc(it.source)+'</a></div></article>';
 }
 const EMPTY_NOTE={};
