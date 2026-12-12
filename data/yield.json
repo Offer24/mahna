@@ -1,0 +1,200 @@
+{
+ "k21": {
+  "q": "Driver with own car Egypt job",
+  "role": "driver_car",
+  "results": 1,
+  "new": 1
+ },
+ "g12": {
+  "q": "site:tanqeeb.com وظائف سائق",
+  "role": "driver",
+  "results": 2,
+  "new": 2
+ },
+ "g10": {
+  "q": "site:linkedin.com/jobs digital marketing Egypt",
+  "role": "marketing",
+  "results": 11,
+  "new": 11
+ },
+ "g11": {
+  "q": "site:bayt.com Egypt SEO specialist jobs",
+  "role": "seo",
+  "results": 13,
+  "new": 13
+ },
+ "k19": {
+  "q": "Light Driver Egypt job",
+  "role": "driver",
+  "results": 1,
+  "new": 1
+ },
+ "f1": {
+  "q": "site:mostaql.com مشاريع سيو",
+  "role": "seo",
+  "results": 12,
+  "new": 12
+ },
+ "k09": {
+  "q": "خبير سيو مطلوب",
+  "role": "seo",
+  "results": 3,
+  "new": 1
+ },
+ "d1": {
+  "q": "site:wuzzuf.net وظائف سائق",
+  "role": "driver",
+  "results": 12,
+  "new": 11
+ },
+ "k29": {
+  "q": "web design freelance project posted",
+  "role": "webdesign",
+  "results": 13,
+  "new": 13
+ },
+ "k26": {
+  "q": "مشاريع سيو مستقل",
+  "role": "seo",
+  "results": 1,
+  "new": 1
+ },
+ "k27": {
+  "q": "مشروع تصميم جرافيك مستقل",
+  "role": "graphic",
+  "results": 4,
+  "new": 4
+ },
+ "k05": {
+  "q": "مسوق إلكتروني مطلوب القاهرة",
+  "role": "marketing",
+  "results": 1,
+  "new": 1
+ },
+ "k28": {
+  "q": "SEO freelance project hiring",
+  "role": "seo",
+  "results": 4,
+  "new": 4
+ },
+ "g2": {
+  "q": "site:wuzzuf.net وظائف مصمم جرافيك",
+  "role": "graphic",
+  "results": 11,
+  "new": 11
+ },
+ "d6": {
+  "q": "site:eg.indeed.com driver Cairo",
+  "role": "driver",
+  "results": 5,
+  "new": 5
+ },
+ "k14": {
+  "q": "Web Designer Egypt job",
+  "role": "webdesign",
+  "results": 3,
+  "new": 3
+ },
+ "k02": {
+  "q": "Graphic Designer Egypt hiring",
+  "role": "graphic",
+  "results": 2,
+  "new": 1
+ },
+ "k13": {
+  "q": "مصمم مواقع مطلوب القاهرة",
+  "role": "webdesign",
+  "results": 6,
+  "new": 4
+ },
+ "k10": {
+  "q": "SEO Specialist Egypt job",
+  "role": "seo",
+  "results": 1,
+  "new": 1
+ },
+ "k04": {
+  "q": "مصمم سوشيال ميديا وظيفة القاهرة",
+  "role": "graphic",
+  "results": 2,
+  "new": 2
+ },
+ "f4": {
+  "q": "site:freelancer.com/projects seo",
+  "role": "seo",
+  "results": 13,
+  "new": 12
+ },
+ "g9": {
+  "q": "site:eg.indeed.com graphic designer Egypt",
+  "role": "graphic",
+  "results": 10,
+  "new": 10
+ },
+ "k06": {
+  "q": "Digital Marketing Specialist Egypt job",
+  "role": "marketing",
+  "results": 4,
+  "new": 4
+ },
+ "g5": {
+  "q": "وظائف مصمم مواقع ويب مصر",
+  "role": "webdesign",
+  "results": 1,
+  "new": 0
+ },
+ "f3": {
+  "q": "site:mostaql.com مشروع تسويق الكتروني",
+  "role": "marketing",
+  "results": 12,
+  "new": 10
+ },
+ "f6": {
+  "q": "site:peopleperhour.com freelance job website design",
+  "role": "webdesign",
+  "results": 14,
+  "new": 14
+ },
+ "g1": {
+  "q": "وظائف مصمم جرافيك القاهرة 15000 جنيه",
+  "role": "graphic",
+  "results": 1,
+  "new": 1
+ },
+ "g4": {
+  "q": "وظائف خبير SEO مصر",
+  "role": "seo",
+  "results": 1,
+  "new": 0
+ },
+ "d4": {
+  "q": "site:tanqeeb.com وظائف سائق القاهرة",
+  "role": "driver",
+  "results": 7,
+  "new": 6
+ },
+ "f2": {
+  "q": "site:mostaql.com مشروع تصميم جرافيك",
+  "role": "graphic",
+  "results": 13,
+  "new": 11
+ },
+ "k03": {
+  "q": "مصمم هوية بصرية مطلوب",
+  "role": "graphic",
+  "results": 6,
+  "new": 3
+ },
+ "k07": {
+  "q": "Media Buyer Egypt job",
+  "role": "marketing",
+  "results": 1,
+  "new": 1
+ },
+ "k30": {
+  "q": "digital marketing freelance project hiring",
+  "role": "marketing",
+  "results": 7,
+  "new": 7
+ }
+}

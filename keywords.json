@@ -1,0 +1,12 @@
+{
+ "roles": {
+  "graphic": ["مصمم جرافيك","جرافيك ديزاينر","Graphic Designer","مصمم هوية بصرية","Brand Identity Designer","مصمم سوشيال ميديا","Social Media Designer","مصمم موشن","Motion Designer"],
+  "marketing": ["مسوق إلكتروني","أخصائي تسويق","Digital Marketing Specialist","Marketing Executive","Performance Marketer","Media Buyer","مسوق أداء","Growth Marketer"],
+  "seo": ["خبير سيو","أخصائي SEO","SEO Specialist","SEO Executive","SEO Manager","محسن محركات البحث","Search Engine Optimizer","SEO Content Writer"],
+  "webdesign": ["مصمم مواقع","Web Designer","UI/UX Designer","مصمم واجهات","Frontend Designer","WordPress Designer"],
+  "driver": ["سائق","سواق","Driver","مندوب توصيل","Delivery Driver","سائق خاص","Private Driver","Light Driver","Heavy Driver"],
+  "driver_car": ["سائق بسيارة","Driver with own car","سائق بسيارته","Delivery Driver with car","مندوب بسيارة"],
+  "car_rental": ["سيارة للإيجار","Car for rent","إيجار سيارات","Car rental","Rent a car","تأجير سيارات","سيارة بالشهر","Car lease"]
+ },
+ "modifiers": ["مطلوب","وظيفة شاغرة","وظائف خالية","توظيف","تعيين فوري","Hiring","Vacancy","Job Opportunity","Open Position","We're hiring","Work from home","Remote","Hybrid","Part-time","دوام جزئي","فريلانس","Freelance"]
+}
