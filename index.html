@@ -77,7 +77,7 @@ footer.f{margin:18px 0 28px;font-size:11.5px;color:#7b8a82;text-align:center;lin
 <header class="top"><div class="wrap">
 <div class="brand"><div class="mark">م</div><div><h1>مهنة</h1><p>وظائف مصر وطلبات الفري لانس — تقرير يومي</p></div></div>
 <div class="kpis"><div class="kpi"><b>54</b>وظائف مصر</div><div class="kpi"><b>53</b>طلبات فري لانس</div>
-<div class="kpi"><b>66</b>وصل حديثًا</div><div class="kpi"><b>2026-12-12 10:53</b>آخر تحديث</div></div>
+<div class="kpi"><b>66</b>وصل حديثًا</div><div class="kpi"><b>2026-12-12 10:54</b>آخر تحديث</div></div>
 <div class="tabs"><button class="tab on" data-tab="jobs" id="tabJobs">وظائف مصر</button><button class="tab" data-tab="free" id="tabFree">فري لانس</button></div>
 </div></header>
 <div class="bar"><div class="wrap"><div class="row">
@@ -118,6 +118,12 @@ function latRuns(s){
   }).join('');
 }
 function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function arPlural(n,one,two,few,many){
+  if(n===1) return one;
+  if(n===2) return two;
+  if(n>=3&&n<=10) return n+' '+few;
+  return n+' '+many;
+}
 function relDate(p){
   if(!p) return '';
   var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(p);
@@ -125,9 +131,10 @@ function relDate(p){
   var d=new Date(+m[1],+m[2]-1,+m[3]), now=new Date(), days=Math.round((now-d)/86400000);
   if(days<=0) return 'النهاردة';
   if(days===1) return 'إمبارح';
-  if(days<30) return 'منذ '+days+' يوم';
-  if(days<365) return 'منذ '+Math.round(days/30)+' شهر';
-  return 'منذ '+Math.round(days/365)+' سنة';
+  if(days<30) return 'منذ '+arPlural(days,'يوم','يومين','أيام','يومًا');
+  var mo=Math.round(days/30);
+  if(days<365) return 'منذ '+arPlural(mo,'شهر','شهرين','أشهر','شهرًا');
+  return 'منذ '+arPlural(Math.round(days/365),'سنة','سنتين','سنوات','سنة');
 }
 function pass(it,skip){
   if(it.tab!==S.tab) return false;
