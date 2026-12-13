@@ -57,7 +57,7 @@
    "qid": "g10",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-08",
+   "pub_date": "2026-12-09",
    "days_ago": 4
   },
   {
@@ -77,7 +77,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -117,7 +117,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -157,7 +157,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-10-13",
+   "pub_date": "2026-10-14",
    "days_ago": 60
   },
   {
@@ -197,7 +197,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -237,7 +237,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 2
   },
   {
@@ -257,7 +257,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-30",
+   "pub_date": "2026-12-01",
    "days_ago": 12
   },
   {
@@ -297,7 +297,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 6
   },
   {
@@ -417,7 +417,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-01",
+   "pub_date": "2026-12-02",
    "days_ago": 11
   },
   {
@@ -437,7 +437,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-21",
+   "pub_date": "2026-11-22",
    "days_ago": 21
   },
   {
@@ -477,7 +477,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 1
   },
   {
@@ -501,6 +501,26 @@
    "days_ago": null
   },
   {
+   "key": "484a1e8dfa2a",
+   "url": "https://wuzzuf.net/jobs/p/cciuotusj1bn-web-designer-uiux-art-media-cairo-egypt",
+   "domain": "wuzzuf.net",
+   "title": "Web Designer - UI/UX",
+   "company": "Art Media",
+   "city": "القاهرة",
+   "salary": null,
+   "budget": null,
+   "part_time": false,
+   "role": "webdesign",
+   "tab": "jobs",
+   "posted": null,
+   "snippet": "A UK-based software company looking for a creative and technically capable Web & UI/UX Designer based in Egypt to join our team remotely. This is primarily a UI/UX and web design role. We are looking for…",
+   "qid": "d5_4",
+   "closed": false,
+   "status": "unknown",
+   "pub_date": "2026-10-14",
+   "days_ago": 60
+  },
+  {
    "key": "e649f62eeede",
    "url": "https://wuzzuf.net/jobs/p/pwsmqc9dneau-driver-light-vehicles-international-committee-of-red-cross-cairo-egypt",
    "domain": "wuzzuf.net",
@@ -517,7 +537,7 @@
    "qid": "k19",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-15",
+   "pub_date": "2026-11-16",
    "days_ago": 27
   },
   {
@@ -540,7 +560,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -563,7 +583,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -586,7 +606,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -609,7 +629,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -632,7 +652,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -655,7 +675,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-05-16",
+   "pub_date": "2026-05-17",
    "days_ago": 210
   },
   {
@@ -678,7 +698,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -701,7 +721,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-17",
+   "pub_date": "2026-03-18",
    "days_ago": 270
   },
   {
@@ -724,7 +744,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -747,7 +767,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -770,7 +790,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-02-15",
+   "pub_date": "2026-02-16",
    "days_ago": 300
   },
   {
@@ -793,7 +813,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -816,7 +836,7 @@
    "qid": "k09",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-03-17",
+   "pub_date": "2026-03-18",
    "days_ago": 270
   },
   {
@@ -836,7 +856,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-27",
+   "pub_date": "2026-11-28",
    "days_ago": 15
   },
   {
@@ -856,7 +876,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-10-13",
+   "pub_date": "2026-10-14",
    "days_ago": 60
   },
   {
@@ -876,7 +896,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-09-13",
+   "pub_date": "2026-09-14",
    "days_ago": 90
   },
   {
@@ -896,7 +916,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -916,7 +936,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-01",
+   "pub_date": "2026-12-02",
    "days_ago": 11
   },
   {
@@ -956,7 +976,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 0
   },
   {
@@ -976,7 +996,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-10-13",
+   "pub_date": "2026-10-14",
    "days_ago": 60
   },
   {
@@ -999,7 +1019,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 0
   },
   {
@@ -1022,7 +1042,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 2
   },
   {
@@ -1045,7 +1065,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -1068,7 +1088,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -1092,7 +1112,7 @@
    "closed": false,
    "status": "closed",
    "pub_date": "2025-08-22",
-   "days_ago": 477
+   "days_ago": 478
   },
   {
    "key": "0d51d96fc52d",
@@ -1114,7 +1134,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-09-13",
+   "pub_date": "2026-09-14",
    "days_ago": 90
   },
   {
@@ -1160,7 +1180,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -1183,7 +1203,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 1
   },
   {
@@ -1206,7 +1226,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 6
   },
   {
@@ -1229,7 +1249,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -1252,7 +1272,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-09",
+   "pub_date": "2026-12-10",
    "days_ago": 3
   },
   {
@@ -1275,7 +1295,7 @@
    "qid": "k26",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -1298,7 +1318,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -1321,7 +1341,7 @@
    "qid": "k27",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -1344,7 +1364,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -1367,7 +1387,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -1387,7 +1407,7 @@
    "qid": "k05",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -1410,7 +1430,7 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-05",
+   "pub_date": "2026-12-06",
    "days_ago": 7
   },
   {
@@ -1433,7 +1453,7 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 2
   },
   {
@@ -1453,7 +1473,7 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-01",
+   "pub_date": "2026-12-02",
    "days_ago": 11
   },
   {
@@ -1473,7 +1493,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-01",
+   "pub_date": "2026-12-02",
    "days_ago": 11
   },
   {
@@ -1493,7 +1513,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-09-13",
+   "pub_date": "2026-09-14",
    "days_ago": 90
   },
   {
@@ -1513,7 +1533,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-05",
+   "pub_date": "2026-12-06",
    "days_ago": 7
   },
   {
@@ -1533,7 +1553,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-15",
+   "pub_date": "2026-11-16",
    "days_ago": 27
   },
   {
@@ -1553,7 +1573,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-17",
+   "pub_date": "2026-11-18",
    "days_ago": 25
   },
   {
@@ -1573,7 +1593,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-02",
+   "pub_date": "2026-12-03",
    "days_ago": 10
   },
   {
@@ -1593,7 +1613,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 1
   },
   {
@@ -1613,7 +1633,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-17",
+   "pub_date": "2026-11-18",
    "days_ago": 25
   },
   {
@@ -1633,7 +1653,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-16",
+   "pub_date": "2026-11-17",
    "days_ago": 26
   },
   {
@@ -1653,7 +1673,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-14",
+   "pub_date": "2026-11-15",
    "days_ago": 28
   },
   {
@@ -1673,7 +1693,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-05-16",
+   "pub_date": "2026-05-17",
    "days_ago": 210
   },
   {
@@ -1713,28 +1733,8 @@
    "qid": "k14",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
-  },
-  {
-   "key": "484a1e8dfa2a",
-   "url": "https://wuzzuf.net/jobs/p/cciuotusj1bn-web-designer-uiux-art-media-cairo-egypt",
-   "domain": "wuzzuf.net",
-   "title": "Web Designer - UI/UX",
-   "company": "Art Media",
-   "city": "القاهرة",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "webdesign",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "A UK-based software company looking for a creative and technically capable Web & UI/UX Designer based in Egypt to join our team remotely. This is primarily a UI/UX and web design role. We are looking for…",
-   "qid": "k14",
-   "closed": false,
-   "status": "unknown",
-   "pub_date": "2026-10-13",
-   "days_ago": 60
   },
   {
    "key": "9e4d03971429",
@@ -1773,7 +1773,7 @@
    "qid": "k13",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2024-12-12",
+   "pub_date": "2024-12-13",
    "days_ago": 730
   },
   {
@@ -1796,7 +1796,7 @@
    "qid": "k13",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -1819,7 +1819,7 @@
    "qid": "k13",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-17",
+   "pub_date": "2026-03-18",
    "days_ago": 270
   },
   {
@@ -1839,7 +1839,7 @@
    "qid": "k04",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-02-15",
+   "pub_date": "2026-02-16",
    "days_ago": 300
   },
   {
@@ -1862,7 +1862,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-04-16",
+   "pub_date": "2026-04-17",
    "days_ago": 240
   },
   {
@@ -1885,7 +1885,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-05",
+   "pub_date": "2026-12-06",
    "days_ago": 7
   },
   {
@@ -1908,7 +1908,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -1931,7 +1931,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-05",
+   "pub_date": "2026-12-06",
    "days_ago": 7
   },
   {
@@ -1954,7 +1954,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-10-13",
+   "pub_date": "2026-10-14",
    "days_ago": 60
   },
   {
@@ -1977,7 +1977,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 1
   },
   {
@@ -2000,7 +2000,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-05",
+   "pub_date": "2026-12-06",
    "days_ago": 7
   },
   {
@@ -2023,7 +2023,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-09-13",
+   "pub_date": "2026-09-14",
    "days_ago": 90
   },
   {
@@ -2046,7 +2046,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2023-12-13",
+   "pub_date": "2023-12-14",
    "days_ago": 1095
   },
   {
@@ -2069,7 +2069,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -2090,7 +2090,7 @@
    "closed": false,
    "status": "unknown",
    "pub_date": "2026-05-17",
-   "days_ago": 209
+   "days_ago": 210
   },
   {
    "key": "2c6501800581",
@@ -2289,7 +2289,7 @@
    "qid": "k06",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 2
   },
   {
@@ -2309,7 +2309,7 @@
    "qid": "k06",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -2332,7 +2332,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-05-16",
+   "pub_date": "2026-05-17",
    "days_ago": 210
   },
   {
@@ -2355,7 +2355,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -2378,7 +2378,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2401,7 +2401,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -2424,7 +2424,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2447,7 +2447,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2470,7 +2470,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2493,7 +2493,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -2516,7 +2516,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2539,7 +2539,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2562,7 +2562,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2605,7 +2605,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -2628,7 +2628,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-17",
+   "pub_date": "2026-03-18",
    "days_ago": 270
   },
   {
@@ -2651,7 +2651,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-04-16",
+   "pub_date": "2026-04-17",
    "days_ago": 240
   },
   {
@@ -2674,7 +2674,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -2697,7 +2697,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -2720,7 +2720,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2743,7 +2743,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2766,7 +2766,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2789,7 +2789,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2024-12-12",
+   "pub_date": "2024-12-13",
    "days_ago": 730
   },
   {
@@ -2809,7 +2809,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-02-15",
+   "pub_date": "2026-02-16",
    "days_ago": 300
   },
   {
@@ -2832,7 +2832,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-15",
+   "pub_date": "2026-06-16",
    "days_ago": 180
   },
   {
@@ -2855,7 +2855,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2875,7 +2875,7 @@
    "qid": "g1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 29
   },
   {
@@ -2958,7 +2958,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -2981,7 +2981,7 @@
    "qid": "f2",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3004,7 +3004,7 @@
    "qid": "f2",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3027,7 +3027,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -3050,7 +3050,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -3073,7 +3073,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-12",
+   "pub_date": "2026-11-13",
    "days_ago": 30
   },
   {
@@ -3096,7 +3096,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3119,7 +3119,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3142,7 +3142,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-15",
+   "pub_date": "2026-07-16",
    "days_ago": 150
   },
   {
@@ -3165,7 +3165,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3188,7 +3188,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-01-16",
+   "pub_date": "2026-01-17",
    "days_ago": 330
   },
   {
@@ -3211,7 +3211,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3234,7 +3234,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3257,7 +3257,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-14",
+   "pub_date": "2026-08-15",
    "days_ago": 120
   },
   {
@@ -3277,7 +3277,7 @@
    "qid": "k07",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2025-12-12",
+   "pub_date": "2025-12-13",
    "days_ago": 365
   },
   {
@@ -3300,7 +3300,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-08",
+   "pub_date": "2026-12-09",
    "days_ago": 4
   },
   {
@@ -3323,7 +3323,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 1
   },
   {
@@ -3346,7 +3346,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 0
   },
   {
@@ -3369,7 +3369,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 0
   },
   {
@@ -3392,7 +3392,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 2
   },
   {
@@ -3415,7 +3415,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 6
   },
   {
@@ -3440,195 +3440,6 @@
    "status": "open",
    "pub_date": null,
    "days_ago": null
-  },
-  {
-   "key": "car_209348081",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D9%87-%D8%A5%D9%85-%D8%AC%D9%8A-5-%D9%85%D9%88%D8%AF%D9%8A%D9%84-2023-%D8%A3%D8%B9%D9%84%D9%89-%D9%81%D8%A6%D8%A9-mg5-for-rent-ID209348081.html",
-   "domain": "dubizzle.com.eg",
-   "title": "MG•MG 5 إيجار سياره إم جي 5 موديل 2023 أعلى فئة - MG5 for rent",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,000 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1000,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209450718",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D9%83%D9%8A%D8%A7-%D8%A7%D8%B3%D8%A8%D9%88%D8%B1%D8%AA%D8%A7%D8%AC-2022-%D9%84%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-kia-sportage-for-rent-ID209450718.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Kia•Sportage كيا اسبورتاج 2022 للايجار Kia Sportage For Rent",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,350 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1350,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209450459",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D9%87%D9%8A%D9%88%D9%86%D8%AF%D8%A7%D9%8A-%D8%A7%D9%84%D9%86%D8%AA%D8%B1%D8%A7-cn7-%D9%84%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-elantra-for-rent-ID209450459.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Hyundai•Elantra هيونداي النترا Cn7 للايجار Elantra For Rent",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,300 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1300,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209649557",
-   "url": "https://www.dubizzle.com.eg/en/ad/hyudnai-tuscon-2026-highline-ID209649557.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Hyundai•Tucson Hyudnai Tuscon 2026 highline",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 2,000 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 2000,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209613769",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D8%A7%D8%B3%D8%AA%D8%A3%D8%AC%D8%B1-%D9%87%D9%8A%D9%88%D9%86%D8%AF%D8%A7%D9%8A-%D8%AA%D9%88%D8%B3%D8%A7%D9%86-2026-rent-the-2026-hyundai-tucson-ID209613769.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Hyundai•Tucson استأجر هيونداي توسان 2026 | Rent the 2026 Hyundai Tucson",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 2,000 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 2000,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209371115",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%87%D9%8A%D9%88%D9%86%D8%AF%D8%A7%D9%8A-%D8%A5%D9%84%D9%86%D8%AA%D8%B1%D8%A7-cn7-%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D8%A9-car-for-rent-ID209371115.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Hyundai•Elantra ايجار سيارة هيونداي إلنترا CN7 الفاخرة car for rent",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,800 جنيه/يوم. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1800,
-   "period": "day",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209674427",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D9%87-%D8%AA%D9%8A%D9%88%D8%AA%D8%A7-%D9%83%D8%B1%D9%88%D9%84%D8%A7-2023-car-for-rent-toyota-corolla-ID209674427.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Toyota•Corolla ايجار سياره تيوتا كرولا 2023 car for rent Toyota corolla",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,150 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1150,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209483959",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D9%87-%D9%83%D9%8A%D8%A7-%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA%D9%88-2023-car-for-rent-kia-cerato-ID209483959.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Kia•Cerato ايجار سياره كيا سيراتو 2023 Car for rent Kia Cerato",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,100 جنيه/شهر. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1100,
-   "period": "month",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
-  },
-  {
-   "key": "car_209642520",
-   "url": "https://www.dubizzle.com.eg/en/ad/%D9%84%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A8%D9%8A%D8%AC%D9%88-3008-%D8%A7%D8%B9%D9%84%D9%89-%D9%81%D8%A6%D8%A9-ID209642520.html",
-   "domain": "dubizzle.com.eg",
-   "title": "Peugeot•3008 للايجار بيجو 3008 اعلى فئة",
-   "company": "",
-   "city": "",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "car_rental",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "إعلان إيجار سيارة من دوبيزل — السعر المعلن 1,850 جنيه/يوم. اللينك اتأكد إنه بيفتح في المتصفح.",
-   "price": 1850,
-   "period": "day",
-   "qid": "car_browser",
-   "status": "unknown",
-   "pub_date": null,
-   "days_ago": null
   }
  ],
  "drops": [
@@ -3648,19 +3459,19 @@
    "key": "653373c89a17",
    "url": "https://wuzzuf.net/jobs/p/g/zarkwdfl8dqv-2-axle-driver-al-sahraa-group-dubai-united-arab-emirates",
    "title": "2 Axle Driver job at Al Sahraa Group in Dubai, United Arab Emirates – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "607473bbd5c8",
    "url": "https://wuzzuf.net/jobs/p/g/akibqvlv4kgo-car-carrier-al-sahraa-group-dubai-united-arab-emirates",
    "title": "Car Carrier job at Al Sahraa Group in Dubai, United Arab Emirates – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "59007e797b44",
    "url": "https://wuzzuf.net/jobs/p/obbmydot5jhn-recruitment-specialist-blue-collar-drivers-hiring-kgroup-cairo-egypt",
    "title": "Recruitment Specialist – Blue Collar & Drivers Hiring job at Kgroup in Nasr City, Cairo – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "79ec16b0c0cf",
@@ -3702,25 +3513,25 @@
    "key": "0dc160c04b9b",
    "url": "https://wuzzuf.net/jobs/p/gzyxe6zfivvu-graphic-designer-egypt-gold-cairo-egypt",
    "title": "Graphic Designer job at Egypt Gold  in Obour City, Cairo – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "17a511168b1d",
    "url": "https://wuzzuf.net/jobs/p/atwswemmw4uf-full-stack-web-developer-generator-cairo-egypt",
    "title": "Full-Stack Web Developer job at Generator in Heliopolis, Cairo – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "747b2f1ad09a",
    "url": "https://wuzzuf.net/jobs/p/czkwlq3seiyl-seo-specialist-namaa-it-cairo-egypt",
    "title": "SEO Specialist job at Namaa IT in Cairo, Egypt – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "02ff071b49f2",
    "url": "https://wuzzuf.net/jobs/p/juyuuhenpzrd-social-media-designer-swapdor-international-trading-cairo-egypt",
    "title": "Social Media Designer job at swapdor international trading in Cairo, Egypt – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "f2bd2a1f52ec",
@@ -3738,13 +3549,13 @@
    "key": "59878fe51031",
    "url": "https://wuzzuf.net/jobs/p/lj6h6tyi0sg8-digital-marketing-specialist-callcentro-cairo-egypt",
    "title": "Digital Marketing Specialist job at CallCentro in Maadi, Cairo – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "20d31371a02f",
    "url": "https://wuzzuf.net/jobs/p/e4ievepocx4u-digital-marketing-media-buying-specialist-salescraft-cairo-egypt",
    "title": "Digital Marketing & Media Buying Specialist job at SalesCraft in Cairo, Egypt – Apply on Wuzzuf",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "1a766c6c8d84",

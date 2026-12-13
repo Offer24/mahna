@@ -23,6 +23,12 @@
   "results": 13,
   "new": 13
  },
+ "d5_4": {
+  "q": "",
+  "role": "",
+  "results": 1,
+  "new": 1
+ },
  "k19": {
   "q": "Light Driver Egypt job",
   "role": "driver",
@@ -93,7 +99,7 @@
   "q": "Web Designer Egypt job",
   "role": "webdesign",
   "results": 3,
-  "new": 3
+  "new": 2
  },
  "k02": {
   "q": "Graphic Designer Egypt hiring",
