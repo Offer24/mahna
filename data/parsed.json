@@ -57,7 +57,7 @@
    "qid": "g10",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-09",
+   "pub_date": "2026-12-10",
    "days_ago": 4
   },
   {
@@ -77,7 +77,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -117,7 +117,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -157,7 +157,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-10-14",
+   "pub_date": "2026-10-15",
    "days_ago": 60
   },
   {
@@ -197,7 +197,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -237,7 +237,7 @@
    "qid": "g10",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 2
   },
   {
@@ -257,7 +257,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-01",
+   "pub_date": "2026-12-02",
    "days_ago": 12
   },
   {
@@ -297,7 +297,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-07",
+   "pub_date": "2026-12-08",
    "days_ago": 6
   },
   {
@@ -417,7 +417,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-02",
+   "pub_date": "2026-12-03",
    "days_ago": 11
   },
   {
@@ -437,7 +437,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-22",
+   "pub_date": "2026-11-23",
    "days_ago": 21
   },
   {
@@ -477,7 +477,7 @@
    "qid": "g11",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 1
   },
   {
@@ -517,7 +517,7 @@
    "qid": "d5_4",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-10-14",
+   "pub_date": "2026-10-15",
    "days_ago": 60
   },
   {
@@ -537,7 +537,7 @@
    "qid": "k19",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-16",
+   "pub_date": "2026-11-17",
    "days_ago": 27
   },
   {
@@ -560,7 +560,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -583,7 +583,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -606,7 +606,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -629,7 +629,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -652,7 +652,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -675,7 +675,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-05-17",
+   "pub_date": "2026-05-18",
    "days_ago": 210
   },
   {
@@ -698,7 +698,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -721,7 +721,7 @@
    "qid": "f1",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-18",
+   "pub_date": "2026-03-19",
    "days_ago": 270
   },
   {
@@ -744,7 +744,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -767,7 +767,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -790,7 +790,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-02-16",
+   "pub_date": "2026-02-17",
    "days_ago": 300
   },
   {
@@ -813,7 +813,7 @@
    "qid": "f1",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -836,7 +836,7 @@
    "qid": "k09",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-03-18",
+   "pub_date": "2026-03-19",
    "days_ago": 270
   },
   {
@@ -856,7 +856,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-28",
+   "pub_date": "2026-11-29",
    "days_ago": 15
   },
   {
@@ -876,7 +876,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-10-14",
+   "pub_date": "2026-10-15",
    "days_ago": 60
   },
   {
@@ -896,7 +896,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-09-14",
+   "pub_date": "2026-09-15",
    "days_ago": 90
   },
   {
@@ -916,7 +916,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -936,7 +936,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-02",
+   "pub_date": "2026-12-03",
    "days_ago": 11
   },
   {
@@ -976,7 +976,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-13",
+   "pub_date": "2026-12-14",
    "days_ago": 0
   },
   {
@@ -996,7 +996,7 @@
    "qid": "d1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-10-14",
+   "pub_date": "2026-10-15",
    "days_ago": 60
   },
   {
@@ -1019,7 +1019,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-13",
+   "pub_date": "2026-12-14",
    "days_ago": 0
   },
   {
@@ -1042,7 +1042,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 2
   },
   {
@@ -1065,7 +1065,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -1088,7 +1088,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -1112,7 +1112,7 @@
    "closed": false,
    "status": "closed",
    "pub_date": "2025-08-22",
-   "days_ago": 478
+   "days_ago": 479
   },
   {
    "key": "0d51d96fc52d",
@@ -1134,7 +1134,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-09-14",
+   "pub_date": "2026-09-15",
    "days_ago": 90
   },
   {
@@ -1180,7 +1180,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -1203,7 +1203,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 1
   },
   {
@@ -1226,7 +1226,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-07",
+   "pub_date": "2026-12-08",
    "days_ago": 6
   },
   {
@@ -1249,7 +1249,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -1272,7 +1272,7 @@
    "qid": "k29",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-10",
+   "pub_date": "2026-12-11",
    "days_ago": 3
   },
   {
@@ -1295,7 +1295,7 @@
    "qid": "k26",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -1318,7 +1318,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -1341,7 +1341,7 @@
    "qid": "k27",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -1364,7 +1364,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -1387,7 +1387,7 @@
    "qid": "k27",
    "closed": true,
    "status": "closed",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -1407,7 +1407,7 @@
    "qid": "k05",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -1430,7 +1430,7 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 7
   },
   {
@@ -1453,7 +1453,7 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 2
   },
   {
@@ -1473,8 +1473,28 @@
    "qid": "k28",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-02",
+   "pub_date": "2026-12-03",
    "days_ago": 11
+  },
+  {
+   "key": "82a749c56a45",
+   "url": "https://wuzzuf.net/jobs/p/xgkzpp7pbvcf-digital-marketing-specialist-b2b-tech-ai-excellence-gate-cairo-egypt",
+   "domain": "wuzzuf.net",
+   "title": "Digital Marketing Specialist (B2B – Tech & AI)",
+   "company": "Excellence Gate",
+   "city": "القاهرة",
+   "salary": null,
+   "budget": null,
+   "part_time": false,
+   "role": "seo",
+   "tab": "jobs",
+   "posted": null,
+   "snippet": "We are looking for a Digital Marketing Specialist to drive B2B growth for our web applications and AI solutions. The role will involve managing content creation, paid advertising campaigns, SEO, and the…",
+   "qid": "d6_2",
+   "closed": false,
+   "status": "unknown",
+   "pub_date": "2026-12-12",
+   "days_ago": 2
   },
   {
    "key": "d080b3ef744c",
@@ -1493,7 +1513,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-02",
+   "pub_date": "2026-12-03",
    "days_ago": 11
   },
   {
@@ -1513,7 +1533,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-09-14",
+   "pub_date": "2026-09-15",
    "days_ago": 90
   },
   {
@@ -1533,7 +1553,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 7
   },
   {
@@ -1553,7 +1573,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-16",
+   "pub_date": "2026-11-17",
    "days_ago": 27
   },
   {
@@ -1573,7 +1593,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-18",
+   "pub_date": "2026-11-19",
    "days_ago": 25
   },
   {
@@ -1593,7 +1613,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-03",
+   "pub_date": "2026-12-04",
    "days_ago": 10
   },
   {
@@ -1613,7 +1633,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 1
   },
   {
@@ -1633,7 +1653,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-18",
+   "pub_date": "2026-11-19",
    "days_ago": 25
   },
   {
@@ -1653,7 +1673,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-17",
+   "pub_date": "2026-11-18",
    "days_ago": 26
   },
   {
@@ -1673,7 +1693,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-15",
+   "pub_date": "2026-11-16",
    "days_ago": 28
   },
   {
@@ -1693,7 +1713,7 @@
    "qid": "g2",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-05-17",
+   "pub_date": "2026-05-18",
    "days_ago": 210
   },
   {
@@ -1733,7 +1753,7 @@
    "qid": "k14",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -1773,7 +1793,7 @@
    "qid": "k13",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2024-12-13",
+   "pub_date": "2024-12-14",
    "days_ago": 730
   },
   {
@@ -1796,7 +1816,7 @@
    "qid": "k13",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -1819,7 +1839,7 @@
    "qid": "k13",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-18",
+   "pub_date": "2026-03-19",
    "days_ago": 270
   },
   {
@@ -1839,7 +1859,7 @@
    "qid": "k04",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-02-16",
+   "pub_date": "2026-02-17",
    "days_ago": 300
   },
   {
@@ -1862,7 +1882,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-04-17",
+   "pub_date": "2026-04-18",
    "days_ago": 240
   },
   {
@@ -1885,7 +1905,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 7
   },
   {
@@ -1908,7 +1928,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -1931,7 +1951,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 7
   },
   {
@@ -1954,7 +1974,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-10-14",
+   "pub_date": "2026-10-15",
    "days_ago": 60
   },
   {
@@ -1977,7 +1997,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 1
   },
   {
@@ -2000,7 +2020,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-06",
+   "pub_date": "2026-12-07",
    "days_ago": 7
   },
   {
@@ -2023,7 +2043,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-09-14",
+   "pub_date": "2026-09-15",
    "days_ago": 90
   },
   {
@@ -2046,7 +2066,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2023-12-14",
+   "pub_date": "2023-12-15",
    "days_ago": 1095
   },
   {
@@ -2069,7 +2089,7 @@
    "qid": "f4",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -2090,7 +2110,7 @@
    "closed": false,
    "status": "unknown",
    "pub_date": "2026-05-17",
-   "days_ago": 210
+   "days_ago": 211
   },
   {
    "key": "2c6501800581",
@@ -2273,26 +2293,6 @@
    "days_ago": null
   },
   {
-   "key": "82a749c56a45",
-   "url": "https://wuzzuf.net/jobs/p/xgkzpp7pbvcf-digital-marketing-specialist-b2b-tech-ai-excellence-gate-cairo-egypt",
-   "domain": "wuzzuf.net",
-   "title": "Digital Marketing Specialist (B2B – Tech & AI)",
-   "company": "Excellence Gate",
-   "city": "القاهرة",
-   "salary": null,
-   "budget": null,
-   "part_time": false,
-   "role": "seo",
-   "tab": "jobs",
-   "posted": null,
-   "snippet": "We are looking for a Digital Marketing Specialist to drive B2B growth for our web applications and AI solutions. The role will involve managing content creation, paid advertising campaigns, SEO, and the…",
-   "qid": "k06",
-   "closed": false,
-   "status": "unknown",
-   "pub_date": "2026-12-11",
-   "days_ago": 2
-  },
-  {
    "key": "8209448cf492",
    "url": "https://wuzzuf.net/jobs/p/cyxha49wbwfa-digital-marketing-specialist-cairo-egypt",
    "domain": "wuzzuf.net",
@@ -2309,7 +2309,7 @@
    "qid": "k06",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -2332,7 +2332,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-05-17",
+   "pub_date": "2026-05-18",
    "days_ago": 210
   },
   {
@@ -2355,7 +2355,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -2378,7 +2378,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2401,7 +2401,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -2424,7 +2424,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2447,7 +2447,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2470,7 +2470,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2493,7 +2493,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -2516,7 +2516,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2539,7 +2539,7 @@
    "qid": "f3",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2562,7 +2562,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2605,7 +2605,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -2628,7 +2628,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-03-18",
+   "pub_date": "2026-03-19",
    "days_ago": 270
   },
   {
@@ -2651,7 +2651,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-04-17",
+   "pub_date": "2026-04-18",
    "days_ago": 240
   },
   {
@@ -2674,7 +2674,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -2697,7 +2697,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -2720,7 +2720,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2743,7 +2743,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2766,7 +2766,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2789,7 +2789,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2024-12-13",
+   "pub_date": "2024-12-14",
    "days_ago": 730
   },
   {
@@ -2809,7 +2809,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-02-16",
+   "pub_date": "2026-02-17",
    "days_ago": 300
   },
   {
@@ -2832,7 +2832,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-06-16",
+   "pub_date": "2026-06-17",
    "days_ago": 180
   },
   {
@@ -2855,7 +2855,7 @@
    "qid": "f6",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2875,7 +2875,7 @@
    "qid": "g1",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2026-11-14",
+   "pub_date": "2026-11-15",
    "days_ago": 29
   },
   {
@@ -2958,7 +2958,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -2981,7 +2981,7 @@
    "qid": "f2",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3004,7 +3004,7 @@
    "qid": "f2",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3027,7 +3027,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -3050,7 +3050,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -3073,7 +3073,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-11-13",
+   "pub_date": "2026-11-14",
    "days_ago": 30
   },
   {
@@ -3096,7 +3096,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3119,7 +3119,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3142,7 +3142,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-07-16",
+   "pub_date": "2026-07-17",
    "days_ago": 150
   },
   {
@@ -3165,7 +3165,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3188,7 +3188,7 @@
    "qid": "f2",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-01-17",
+   "pub_date": "2026-01-18",
    "days_ago": 330
   },
   {
@@ -3211,7 +3211,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3234,7 +3234,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3257,7 +3257,7 @@
    "qid": "k03",
    "closed": true,
    "status": "closed",
-   "pub_date": "2026-08-15",
+   "pub_date": "2026-08-16",
    "days_ago": 120
   },
   {
@@ -3277,7 +3277,7 @@
    "qid": "k07",
    "closed": false,
    "status": "unknown",
-   "pub_date": "2025-12-13",
+   "pub_date": "2025-12-14",
    "days_ago": 365
   },
   {
@@ -3300,7 +3300,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-09",
+   "pub_date": "2026-12-10",
    "days_ago": 4
   },
   {
@@ -3323,7 +3323,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-12",
+   "pub_date": "2026-12-13",
    "days_ago": 1
   },
   {
@@ -3346,7 +3346,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-13",
+   "pub_date": "2026-12-14",
    "days_ago": 0
   },
   {
@@ -3369,7 +3369,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-13",
+   "pub_date": "2026-12-14",
    "days_ago": 0
   },
   {
@@ -3392,7 +3392,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-11",
+   "pub_date": "2026-12-12",
    "days_ago": 2
   },
   {
@@ -3415,7 +3415,7 @@
    "qid": "k30",
    "closed": false,
    "status": "closed",
-   "pub_date": "2026-12-07",
+   "pub_date": "2026-12-08",
    "days_ago": 6
   },
   {
@@ -3447,7 +3447,7 @@
    "key": "68f1e8d6762d",
    "url": "https://uae.tanqeeb.com/ar/jobs-in-uae/all/jobs/021191361.html",
    "title": "سائق ليموزين | وظائف تنقيب",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "2d06e0869b91",
@@ -3484,6 +3484,18 @@
    "url": "https://www.freelancer.com/projects/keyword-research/experienced-seo-specialist-needed-40842841",
    "title": "Experienced SEO Specialist Needed | Freelancer",
    "why": "لينك ميت (404)"
+  },
+  {
+   "key": "20d31371a02f",
+   "url": "https://wuzzuf.net/jobs/p/e4ievepocx4u-digital-marketing-media-buying-specialist-salescraft-cairo-egypt",
+   "title": "Digital Marketing & Media Buying Specialist job at SalesCraft in Cairo, Egypt – Apply on Wuzzuf",
+   "why": "صفحة غير مفهومة"
+  },
+  {
+   "key": "b635c5db2774",
+   "url": "https://wuzzuf.net/jobs/p/shnqvx6dt2m6-digital-marketing-campaign-performance-specialist-madar-soft-alexandria-egypt",
+   "title": "Digital Marketing & Campaign Performance Specialist job at Madar Soft in Fleming, Alexandria – Apply on Wuzzuf",
+   "why": "ملف مش موجود"
   },
   {
    "key": "720651de0baf",
@@ -3552,27 +3564,27 @@
    "why": "صفحة غير مفهومة"
   },
   {
-   "key": "20d31371a02f",
-   "url": "https://wuzzuf.net/jobs/p/e4ievepocx4u-digital-marketing-media-buying-specialist-salescraft-cairo-egypt",
-   "title": "Digital Marketing & Media Buying Specialist job at SalesCraft in Cairo, Egypt – Apply on Wuzzuf",
-   "why": "صفحة غير مفهومة"
-  },
-  {
    "key": "1a766c6c8d84",
    "url": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021211623.html",
    "title": "Fleet Acquisition Supervisor - Box | Jobs in Cairo | TanQeeb Jobs",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "4203a438a0ac",
    "url": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021170824.html",
    "title": "Area Supervisor | Jobs in Cairo | TanQeeb Jobs",
-   "why": "ملف مش موجود"
+   "why": "صفحة غير مفهومة"
   },
   {
    "key": "40e1e8043d56",
    "url": "https://egypt.tanqeeb.com/ar/jobs-in-middle-east/all/jobs/020797279.html",
    "title": "Workshop Engineer | Jobs in Cairo | TanQeeb Jobs",
+   "why": "ملف مش موجود"
+  },
+  {
+   "key": "87a404c7db40",
+   "url": "https://wuzzuf.net/jobs/p/zusxwcxjekhb-seo-specialist-octopuspro-pty-ltd-cairo-egypt",
+   "title": "SEO Specialist job at OctopusPro Pty Ltd in Nasr City, Cairo – Apply on Wuzzuf",
    "why": "ملف مش موجود"
   }
  ]

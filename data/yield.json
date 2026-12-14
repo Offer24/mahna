@@ -83,6 +83,12 @@
   "results": 4,
   "new": 4
  },
+ "d6_2": {
+  "q": "",
+  "role": "",
+  "results": 4,
+  "new": 3
+ },
  "g2": {
   "q": "site:wuzzuf.net وظائف مصمم جرافيك",
   "role": "graphic",
@@ -141,7 +147,7 @@
   "q": "Digital Marketing Specialist Egypt job",
   "role": "marketing",
   "results": 4,
-  "new": 4
+  "new": 2
  },
  "g5": {
   "q": "وظائف مصمم مواقع ويب مصر",
@@ -184,6 +190,12 @@
   "role": "graphic",
   "results": 13,
   "new": 11
+ },
+ "d6_3": {
+  "q": "",
+  "role": "",
+  "results": 2,
+  "new": 1
  },
  "k03": {
   "q": "مصمم هوية بصرية مطلوب",
