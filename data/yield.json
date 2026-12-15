@@ -5,6 +5,12 @@
   "results": 1,
   "new": 1
  },
+ "1215_12": {
+  "q": "",
+  "role": "",
+  "results": 12,
+  "new": 12
+ },
  "g12": {
   "q": "site:tanqeeb.com وظائف سائق",
   "role": "driver",
@@ -28,6 +34,12 @@
   "role": "",
   "results": 1,
   "new": 1
+ },
+ "1215_4": {
+  "q": "",
+  "role": "",
+  "results": 11,
+  "new": 11
  },
  "k19": {
   "q": "Light Driver Egypt job",
@@ -56,6 +68,12 @@
  "k29": {
   "q": "web design freelance project posted",
   "role": "webdesign",
+  "results": 13,
+  "new": 13
+ },
+ "1215_1": {
+  "q": "",
+  "role": "",
   "results": 13,
   "new": 13
  },
@@ -89,23 +107,53 @@
   "results": 4,
   "new": 3
  },
+ "1215_7": {
+  "q": "",
+  "role": "",
+  "results": 15,
+  "new": 15
+ },
+ "1215_9": {
+  "q": "",
+  "role": "",
+  "results": 11,
+  "new": 1
+ },
+ "1215_2": {
+  "q": "",
+  "role": "",
+  "results": 8,
+  "new": 8
+ },
+ "1215_5": {
+  "q": "",
+  "role": "",
+  "results": 8,
+  "new": 8
+ },
+ "1215_3": {
+  "q": "",
+  "role": "",
+  "results": 10,
+  "new": 6
+ },
  "g2": {
   "q": "site:wuzzuf.net وظائف مصمم جرافيك",
   "role": "graphic",
   "results": 11,
-  "new": 11
+  "new": 7
  },
  "d6": {
   "q": "site:eg.indeed.com driver Cairo",
   "role": "driver",
   "results": 5,
-  "new": 5
+  "new": 4
  },
  "k14": {
   "q": "Web Designer Egypt job",
   "role": "webdesign",
   "results": 3,
-  "new": 2
+  "new": 1
  },
  "k02": {
   "q": "Graphic Designer Egypt hiring",
@@ -130,6 +178,18 @@
   "role": "graphic",
   "results": 2,
   "new": 2
+ },
+ "1215_10": {
+  "q": "",
+  "role": "",
+  "results": 6,
+  "new": 5
+ },
+ "1215_11": {
+  "q": "",
+  "role": "",
+  "results": 10,
+  "new": 10
  },
  "f4": {
   "q": "site:freelancer.com/projects seo",
@@ -195,7 +255,13 @@
   "q": "",
   "role": "",
   "results": 2,
-  "new": 1
+  "new": 0
+ },
+ "1215_8": {
+  "q": "",
+  "role": "",
+  "results": 11,
+  "new": 11
  },
  "k03": {
   "q": "مصمم هوية بصرية مطلوب",
