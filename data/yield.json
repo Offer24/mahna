@@ -1,284 +1,152 @@
 {
- "k21": {
-  "q": "Driver with own car Egypt job",
-  "role": "driver_car",
-  "results": 1,
-  "new": 1
- },
- "1215_12": {
-  "q": "",
-  "role": "",
-  "results": 12,
-  "new": 12
- },
- "g12": {
-  "q": "site:tanqeeb.com وظائف سائق",
-  "role": "driver",
-  "results": 2,
-  "new": 2
- },
- "g10": {
-  "q": "site:linkedin.com/jobs digital marketing Egypt",
+ "1216_6": {
+  "q": "site:bayt.com Egypt digital marketing jobs",
   "role": "marketing",
-  "results": 11,
-  "new": 11
- },
- "g11": {
-  "q": "site:bayt.com Egypt SEO specialist jobs",
-  "role": "seo",
-  "results": 13,
-  "new": 13
- },
- "d5_4": {
-  "q": "",
-  "role": "",
-  "results": 1,
-  "new": 1
- },
- "1215_4": {
-  "q": "",
-  "role": "",
-  "results": 11,
-  "new": 11
- },
- "k19": {
-  "q": "Light Driver Egypt job",
-  "role": "driver",
-  "results": 1,
-  "new": 1
- },
- "f1": {
-  "q": "site:mostaql.com مشاريع سيو",
-  "role": "seo",
-  "results": 12,
-  "new": 12
- },
- "k09": {
-  "q": "خبير سيو مطلوب",
-  "role": "seo",
-  "results": 3,
-  "new": 1
- },
- "d1": {
-  "q": "site:wuzzuf.net وظائف سائق",
-  "role": "driver",
-  "results": 12,
-  "new": 11
- },
- "k29": {
-  "q": "web design freelance project posted",
-  "role": "webdesign",
-  "results": 13,
-  "new": 13
- },
- "1215_1": {
-  "q": "",
-  "role": "",
-  "results": 13,
-  "new": 13
- },
- "k26": {
-  "q": "مشاريع سيو مستقل",
-  "role": "seo",
-  "results": 1,
-  "new": 1
- },
- "k27": {
-  "q": "مشروع تصميم جرافيك مستقل",
-  "role": "graphic",
-  "results": 4,
-  "new": 4
- },
- "k05": {
-  "q": "مسوق إلكتروني مطلوب القاهرة",
-  "role": "marketing",
-  "results": 1,
-  "new": 1
- },
- "k28": {
-  "q": "SEO freelance project hiring",
-  "role": "seo",
-  "results": 4,
-  "new": 4
- },
- "d6_2": {
-  "q": "",
-  "role": "",
-  "results": 4,
-  "new": 3
- },
- "1215_7": {
-  "q": "",
-  "role": "",
   "results": 15,
   "new": 15
  },
- "1215_9": {
-  "q": "",
-  "role": "",
-  "results": 11,
-  "new": 1
- },
- "1215_2": {
-  "q": "",
-  "role": "",
-  "results": 8,
-  "new": 8
- },
- "1215_5": {
-  "q": "",
-  "role": "",
-  "results": 8,
-  "new": 8
- },
- "1215_3": {
-  "q": "",
-  "role": "",
-  "results": 10,
-  "new": 6
- },
- "g2": {
-  "q": "site:wuzzuf.net وظائف مصمم جرافيك",
-  "role": "graphic",
-  "results": 11,
-  "new": 7
- },
- "d6": {
-  "q": "site:eg.indeed.com driver Cairo",
-  "role": "driver",
-  "results": 5,
-  "new": 4
- },
- "k14": {
-  "q": "Web Designer Egypt job",
-  "role": "webdesign",
-  "results": 3,
-  "new": 1
- },
- "k02": {
-  "q": "Graphic Designer Egypt hiring",
-  "role": "graphic",
-  "results": 2,
-  "new": 1
- },
- "k13": {
-  "q": "مصمم مواقع مطلوب القاهرة",
-  "role": "webdesign",
-  "results": 6,
-  "new": 4
- },
- "k10": {
-  "q": "SEO Specialist Egypt job",
+ "1216_19": {
+  "q": "site:wuzzuf.net/jobs/p SEO specialist",
   "role": "seo",
-  "results": 1,
-  "new": 1
+  "results": 15,
+  "new": 15
  },
- "k04": {
-  "q": "مصمم سوشيال ميديا وظيفة القاهرة",
+ "1216_32": {
+  "q": "site:peopleperhour.com/freelance-jobs graphic design",
   "role": "graphic",
-  "results": 2,
-  "new": 2
+  "results": 15,
+  "new": 15
  },
- "1215_10": {
-  "q": "",
-  "role": "",
-  "results": 6,
-  "new": 5
- },
- "1215_11": {
-  "q": "",
-  "role": "",
-  "results": 10,
-  "new": 10
- },
- "f4": {
+ "1216_29": {
   "q": "site:freelancer.com/projects seo",
   "role": "seo",
-  "results": 13,
+  "results": 15,
+  "new": 15
+ },
+ "1216_31": {
+  "q": "site:peopleperhour.com/freelance-jobs seo",
+  "role": "seo",
+  "results": 15,
+  "new": 15
+ },
+ "1216_30": {
+  "q": "site:freelancer.com/projects digital marketing",
+  "role": "marketing",
+  "results": 15,
+  "new": 15
+ },
+ "1216_15": {
+  "q": "site:freelancer.com/projects graphic design",
+  "role": "graphic",
+  "results": 15,
+  "new": 15
+ },
+ "1216_13": {
+  "q": "site:mostaql.com مشاريع تحسين محركات البحث",
+  "role": "seo",
+  "results": 12,
   "new": 12
  },
- "g9": {
-  "q": "site:eg.indeed.com graphic designer Egypt",
-  "role": "graphic",
-  "results": 10,
-  "new": 10
- },
- "k06": {
-  "q": "Digital Marketing Specialist Egypt job",
-  "role": "marketing",
-  "results": 4,
-  "new": 2
- },
- "g5": {
-  "q": "وظائف مصمم مواقع ويب مصر",
-  "role": "webdesign",
-  "results": 1,
-  "new": 0
- },
- "f3": {
-  "q": "site:mostaql.com مشروع تسويق الكتروني",
-  "role": "marketing",
-  "results": 12,
-  "new": 10
- },
- "f6": {
-  "q": "site:peopleperhour.com freelance job website design",
-  "role": "webdesign",
-  "results": 14,
-  "new": 14
- },
- "g1": {
-  "q": "وظائف مصمم جرافيك القاهرة 15000 جنيه",
-  "role": "graphic",
-  "results": 1,
-  "new": 1
- },
- "g4": {
-  "q": "وظائف خبير SEO مصر",
+ "1216_25": {
+  "q": "site:bayt.com/en/egypt/jobs seo specialist",
   "role": "seo",
-  "results": 1,
-  "new": 0
- },
- "d4": {
-  "q": "site:tanqeeb.com وظائف سائق القاهرة",
-  "role": "driver",
-  "results": 7,
-  "new": 6
- },
- "f2": {
-  "q": "site:mostaql.com مشروع تصميم جرافيك",
-  "role": "graphic",
   "results": 13,
-  "new": 11
+  "new": 13
  },
- "d6_3": {
-  "q": "",
-  "role": "",
-  "results": 2,
-  "new": 0
+ "1216_10": {
+  "q": "مصمم مواقع ووردبريس مطلوب",
+  "role": "webdesign",
+  "results": 5,
+  "new": 5
  },
- "1215_8": {
-  "q": "",
-  "role": "",
-  "results": 11,
-  "new": 11
- },
- "k03": {
-  "q": "مصمم هوية بصرية مطلوب",
+ "1216_27": {
+  "q": "site:mostaql.com مشاريع تصميم جرافيك",
   "role": "graphic",
-  "results": 6,
+  "results": 3,
   "new": 3
  },
- "k07": {
-  "q": "Media Buyer Egypt job",
+ "1216_28": {
+  "q": "site:mostaql.com مشاريع تصميم مواقع",
+  "role": "webdesign",
+  "results": 5,
+  "new": 5
+ },
+ "1216_24": {
+  "q": "site:bayt.com/en/egypt/jobs graphic designer",
+  "role": "graphic",
+  "results": 13,
+  "new": 13
+ },
+ "1216_26": {
+  "q": "site:bayt.com/en/egypt/jobs driver",
+  "role": "driver",
+  "results": 15,
+  "new": 15
+ },
+ "1216_5": {
+  "q": "Media Buyer وظيفة القاهرة",
   "role": "marketing",
+  "results": 4,
+  "new": 4
+ },
+ "1216_3": {
+  "q": "Graphic Designer Egypt hiring remote",
+  "role": "graphic",
   "results": 1,
   "new": 1
  },
- "k30": {
-  "q": "digital marketing freelance project hiring",
+ "1216_14": {
+  "q": "site:mostaql.com مشروع إدارة سوشيال ميديا",
   "role": "marketing",
-  "results": 7,
-  "new": 7
+  "results": 15,
+  "new": 15
+ },
+ "1216_18": {
+  "q": "site:wuzzuf.net/jobs/p digital marketing",
+  "role": "marketing",
+  "results": 15,
+  "new": 15
+ },
+ "1216_17": {
+  "q": "site:wuzzuf.net/jobs/p graphic designer",
+  "role": "graphic",
+  "results": 15,
+  "new": 15
+ },
+ "1216_22": {
+  "q": "site:egypt.tanqeeb.com وظائف تسويق",
+  "role": "marketing",
+  "results": 9,
+  "new": 9
+ },
+ "1216_20": {
+  "q": "site:wuzzuf.net/jobs/p driver",
+  "role": "driver",
+  "results": 15,
+  "new": 15
+ },
+ "1216_21": {
+  "q": "site:egypt.tanqeeb.com وظائف تصميم جرافيك",
+  "role": "graphic",
+  "results": 12,
+  "new": 12
+ },
+ "1216_9": {
+  "q": "UI UX Designer Egypt job Cairo",
+  "role": "webdesign",
+  "results": 1,
+  "new": 1
+ },
+ "1216_23": {
+  "q": "site:egypt.tanqeeb.com وظائف تصميم مواقع",
+  "role": "webdesign",
+  "results": 10,
+  "new": 4
+ },
+ "1216_8": {
+  "q": "site:tanqeeb.com خبير سيو",
+  "role": "seo",
+  "results": 6,
+  "new": 6
  }
 }
