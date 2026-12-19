@@ -1,146 +1,152 @@
 {
- "1218_2": {
-  "q": "site:wuzzuf.net/jobs/p graphic designer",
-  "role": "graphic",
-  "results": 15,
-  "new": 15
- },
- "1218_25": {
-  "q": "site:freelancer.com/projects graphic design",
-  "role": "graphic",
-  "results": 15,
-  "new": 15
- },
- "1218_16": {
-  "q": "site:egypt.tanqeeb.com وظائف تصميم",
-  "role": "graphic",
-  "results": 13,
-  "new": 13
- },
- "1218_26": {
-  "q": "site:peopleperhour.com/freelance-jobs seo",
+ "1219_26": {
+  "q": "site:peopleperhour.com/freelance-jobs SEO Executive",
   "role": "seo",
-  "results": 14,
-  "new": 14
+  "results": 15,
+  "new": 15
  },
- "1218_28": {
-  "q": "site:peopleperhour.com/freelance-jobs graphic design",
+ "1219_25": {
+  "q": "site:freelancer.com/projects Brand Identity Designer",
   "role": "graphic",
   "results": 15,
   "new": 15
  },
- "1218_19": {
-  "q": "site:mostaql.com مشروع تسويق",
-  "role": "marketing",
-  "results": 14,
-  "new": 14
+ "1219_28": {
+  "q": "site:peopleperhour.com/freelance-jobs Motion Designer",
+  "role": "graphic",
+  "results": 15,
+  "new": 15
  },
- "1218_29": {
-  "q": "site:peopleperhour.com/freelance-jobs wordpress",
+ "1219_10": {
+  "q": "Web Designer UI UX وظيفة القاهرة",
+  "role": "webdesign",
+  "results": 1,
+  "new": 1
+ },
+ "1219_11": {
+  "q": "site:wuzzuf.net/jobs/p UI/UX Designer",
   "role": "webdesign",
   "results": 15,
   "new": 15
  },
- "1218_24": {
-  "q": "site:freelancer.com/projects marketing",
+ "1219_16": {
+  "q": "site:egypt.tanqeeb.com وظائف Brand Identity Designer",
+  "role": "graphic",
+  "results": 13,
+  "new": 13
+ },
+ "1219_2": {
+  "q": "site:wuzzuf.net/jobs/p Motion Designer",
+  "role": "graphic",
+  "results": 13,
+  "new": 13
+ },
+ "1219_19": {
+  "q": "site:mostaql.com مشروع Media Buyer",
+  "role": "marketing",
+  "results": 14,
+  "new": 14
+ },
+ "1219_9": {
+  "q": "site:bayt.com/en/egypt/jobs SEO Manager",
+  "role": "seo",
+  "results": 13,
+  "new": 13
+ },
+ "1219_13": {
+  "q": "site:wuzzuf.net/jobs/p Heavy Driver",
+  "role": "driver",
+  "results": 15,
+  "new": 15
+ },
+ "1219_3": {
+  "q": "Brand Identity Designer Egypt job hiring",
+  "role": "graphic",
+  "results": 2,
+  "new": 2
+ },
+ "1219_29": {
+  "q": "site:peopleperhour.com/freelance-jobs Web Designer",
+  "role": "webdesign",
+  "results": 15,
+  "new": 15
+ },
+ "1219_24": {
+  "q": "site:freelancer.com/projects Performance Marketer",
   "role": "marketing",
   "results": 15,
   "new": 15
  },
- "1218_17": {
-  "q": "site:mostaql.com مشاريع سيو",
+ "1219_27": {
+  "q": "site:peopleperhour.com/freelance-jobs Media Buyer",
+  "role": "marketing",
+  "results": 15,
+  "new": 15
+ },
+ "1219_17": {
+  "q": "site:mostaql.com مشاريع SEO Executive",
   "role": "seo",
+  "results": 10,
+  "new": 10
+ },
+ "1219_23": {
+  "q": "site:freelancer.com/projects SEO Specialist",
+  "role": "seo",
+  "results": 15,
+  "new": 15
+ },
+ "1219_6": {
+  "q": "site:bayt.com/en/egypt/jobs Digital Marketing Specialist",
+  "role": "marketing",
+  "results": 13,
+  "new": 13
+ },
+ "1219_4": {
+  "q": "Vacancy Marketing Executive القاهرة راتب",
+  "role": "marketing",
+  "results": 2,
+  "new": 2
+ },
+ "1219_15": {
+  "q": "site:egypt.tanqeeb.com وظائف Growth Marketer",
+  "role": "marketing",
   "results": 12,
   "new": 12
  },
- "1218_10": {
-  "q": "مصمم مواقع UI UX وظيفة القاهرة",
-  "role": "webdesign",
-  "results": 2,
-  "new": 2
- },
- "1218_30": {
-  "q": "site:bayt.com/en/egypt/jobs ui ux designer",
-  "role": "webdesign",
-  "results": 15,
-  "new": 15
- },
- "1218_22": {
-  "q": "site:mostaql.com تصميم موقع",
-  "role": "webdesign",
-  "results": 2,
-  "new": 2
- },
- "1218_6": {
-  "q": "site:bayt.com/en/egypt/jobs marketing specialist",
-  "role": "marketing",
-  "results": 14,
-  "new": 14
- },
- "1218_5": {
-  "q": "site:wuzzuf.net/jobs/p digital marketing",
-  "role": "marketing",
-  "results": 15,
-  "new": 15
- },
- "1218_8": {
-  "q": "site:wuzzuf.net/jobs/p SEO specialist",
+ "1219_8": {
+  "q": "site:wuzzuf.net/jobs/p SEO Specialist",
   "role": "seo",
   "results": 15,
   "new": 15
  },
- "1218_15": {
-  "q": "site:egypt.tanqeeb.com وظائف تسويق",
-  "role": "marketing",
-  "results": 9,
-  "new": 9
- },
- "1218_27": {
-  "q": "site:peopleperhour.com/freelance-jobs marketing",
-  "role": "marketing",
-  "results": 15,
-  "new": 14
- },
- "1218_13": {
-  "q": "site:wuzzuf.net/jobs/p driver",
-  "role": "driver",
-  "results": 15,
-  "new": 15
- },
- "1218_31": {
-  "q": "site:bayt.com/en/egypt/jobs driver",
-  "role": "driver",
-  "results": 15,
-  "new": 15
- },
- "1218_23": {
-  "q": "site:freelancer.com/projects seo",
-  "role": "seo",
-  "results": 15,
-  "new": 15
- },
- "1218_11": {
-  "q": "site:wuzzuf.net/jobs/p web designer",
-  "role": "webdesign",
-  "results": 15,
-  "new": 15
- },
- "1218_32": {
-  "q": "site:bayt.com/en/egypt/jobs graphic designer",
+ "1219_1": {
+  "q": "Graphic Designer القاهرة 2026",
   "role": "graphic",
+  "results": 1,
+  "new": 1
+ },
+ "1219_5": {
+  "q": "site:wuzzuf.net/jobs/p Performance Marketer",
+  "role": "marketing",
   "results": 13,
   "new": 13
  },
- "1218_9": {
-  "q": "site:bayt.com/en/egypt/jobs seo",
-  "role": "seo",
-  "results": 13,
-  "new": 12
- },
- "1218_3": {
-  "q": "Graphic Designer Egypt job hiring",
+ "1219_32": {
+  "q": "site:bayt.com/en/egypt/jobs Motion Designer",
   "role": "graphic",
-  "results": 2,
-  "new": 2
+  "results": 14,
+  "new": 14
+ },
+ "1219_31": {
+  "q": "site:bayt.com/en/egypt/jobs Delivery Driver",
+  "role": "driver",
+  "results": 15,
+  "new": 15
+ },
+ "1219_30": {
+  "q": "site:bayt.com/en/egypt/jobs Web Designer",
+  "role": "webdesign",
+  "results": 13,
+  "new": 11
  }
 }
