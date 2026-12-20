@@ -1,4 +1,58 @@
 {
+ "20_x13": {
+  "q": "(توسيع 2026-12-20) 20_x13",
+  "role": "other",
+  "results": 15,
+  "new": 15
+ },
+ "20_x1": {
+  "q": "(توسيع 2026-12-20) 20_x1",
+  "role": "graphic",
+  "results": 14,
+  "new": 14
+ },
+ "20_x2": {
+  "q": "(توسيع 2026-12-20) 20_x2",
+  "role": "marketing",
+  "results": 14,
+  "new": 14
+ },
+ "20_x6": {
+  "q": "(توسيع 2026-12-20) 20_x6",
+  "role": "other",
+  "results": 15,
+  "new": 15
+ },
+ "20_x7": {
+  "q": "(توسيع 2026-12-20) 20_x7",
+  "role": "other",
+  "results": 15,
+  "new": 15
+ },
+ "20_x3": {
+  "q": "(توسيع 2026-12-20) 20_x3",
+  "role": "marketing",
+  "results": 15,
+  "new": 15
+ },
+ "20_x8": {
+  "q": "(توسيع 2026-12-20) 20_x8",
+  "role": "other",
+  "results": 15,
+  "new": 15
+ },
+ "20_x5": {
+  "q": "(توسيع 2026-12-20) 20_x5",
+  "role": "other",
+  "results": 15,
+  "new": 15
+ },
+ "20_x4": {
+  "q": "(توسيع 2026-12-20) 20_x4",
+  "role": "graphic",
+  "results": 15,
+  "new": 15
+ },
  "20_2": {
   "q": "site:wuzzuf.net/jobs/p Graphic Designer",
   "role": "graphic",
@@ -11,6 +65,12 @@
   "results": 2,
   "new": 2
  },
+ "20_x14": {
+  "q": "(توسيع 2026-12-20) 20_x14",
+  "role": "graphic",
+  "results": 15,
+  "new": 15
+ },
  "20_3": {
   "q": "Social Media Designer Egypt job hiring",
   "role": "graphic",
@@ -21,7 +81,7 @@
   "q": "site:bayt.com/en/egypt/jobs Marketing Executive",
   "role": "marketing",
   "results": 15,
-  "new": 15
+  "new": 14
  },
  "20_5": {
   "q": "site:wuzzuf.net/jobs/p Media Buyer",
@@ -46,6 +106,12 @@
   "role": "webdesign",
   "results": 15,
   "new": 15
+ },
+ "20_x9": {
+  "q": "(توسيع 2026-12-20) 20_x9",
+  "role": "other",
+  "results": 15,
+  "new": 12
  },
  "20_17": {
   "q": "site:mostaql.com مشاريع SEO Manager",
@@ -129,7 +195,7 @@
   "q": "site:bayt.com/en/egypt/jobs Graphic Designer",
   "role": "graphic",
   "results": 13,
-  "new": 13
+  "new": 12
  },
  "20_31": {
   "q": "site:bayt.com/en/egypt/jobs Private Driver",
@@ -142,5 +208,23 @@
   "role": "marketing",
   "results": 2,
   "new": 2
+ },
+ "20_x10": {
+  "q": "(توسيع 2026-12-20) 20_x10",
+  "role": "marketing",
+  "results": 15,
+  "new": 11
+ },
+ "20_x12": {
+  "q": "(توسيع 2026-12-20) 20_x12",
+  "role": "other",
+  "results": 10,
+  "new": 10
+ },
+ "20_x11": {
+  "q": "(توسيع 2026-12-20) 20_x11",
+  "role": "other",
+  "results": 14,
+  "new": 14
  }
 }
